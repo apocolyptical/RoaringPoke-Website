@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@custom-variant pokemonFound (&:where(.pokemonFound, .pokemonFound *));
+
+@theme {
+    --color-Pokeball-Top: #f04037;
+    --color-Pokeball-Bottom: #f3f2f2;
+    --color-Pokeball-Sides: #dedede;
+
+    --color-Duskball-Top: #4c8645;
+    --color-Duskball-Darker-Top: #3c6b37;
+    --color-Duskball-Bottom: #1e1e1e;
+    --color-Duskball-Circle: #ca6631;
+    --color-Duskball-Darker-Circle: #ad572a;
+    --color-Duskball-Sides: #0f0f0f;
+}
